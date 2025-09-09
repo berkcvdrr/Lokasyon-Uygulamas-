@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Admin Paneli</title>
+</head>
+<body class="bg-gray-300">
+    <div class="max-w-4xl mx-auto p-6">
+        <h1 class="text-3xl font-bold mb-4">Admin Paneli</h1>
+        <h2 class="text-2xl font-semibold mb-2">Kullanıcı Lokasyonları</h2>
+        <ul class="bg-white shadow-md rounded-lg divide-y divide-gray-200">
+            {% for location in user_locations %}
+            <li class="p-4 flex justify-between items-center">
+                <span>Kullanıcı Id: {{location.user_id}}</span>
+                <span>Enlem: {{location.latitude}}, Boylam: {{location.longitude}}</span>
+            </li>
+            {% endfor %}
+        </ul>
+    </div>
+    
+</body>
+</html>

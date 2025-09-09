@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Ana Sayfa</title>
+    <style>
+        .bg-custom{
+            background-image: url('/images/bg.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+
+<body class="bg-custom h-screen flex">
+    <nav class="bg-neutral-900 text-white shadow-md w-64">
+        <div class="container mx-auto px-4 py-2">
+            <div class="text-xl font-bold mb-4">
+                <p>Hoşgeldiniz Lokasyon Uygulaması</p>
+            </div>
+        </div>
+        <div class="space-y-4 ">
+            <a href="/register" class="block bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600">Kullanıcı Kaydı</a>
+            <a href="/login" class="block bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600">Kullanıcı Girişi</a>
+            <a href="/admin_login" class="block bg-red-500 text-white px-4 py-2 rounded-lg hover:bg-red-600">Admin Girişi</a>
+            
+        </div>
+    </nav>
+</body>
+
+</html>
